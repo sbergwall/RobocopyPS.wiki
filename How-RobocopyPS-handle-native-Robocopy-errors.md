@@ -1,5 +1,3 @@
-# How RobocopyPS handle native Robocopy errors
-
 In this example we try to use the -Backup parameter (/B) without having permission to do so. Invoke-Robocopy, at the moment, do not know if it should be a terminating or a non terminating error in PowerShell, so it will throw all errors it can find as non terminating and continue.
 
 ```` PowerShell
